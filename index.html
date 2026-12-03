@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f5f0">
+    <meta name="description" content="Городская одежда и обувь на каждый день. Выбирай свой стиль в STORE.">
+    <title>STORE — одежда для своего ритма</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="topline"><span data-i18n="shipping">Бесплатная доставка от 5 000 сом</span> <span>·</span> <span data-i18n="newCollection">Новая коллекция уже здесь</span></div>
+    <header class="site-header">
+        <a class="brand" href="#" aria-label="STORE — на главную">st<span>o</span>re<span class="brand-dot">.</span></a>
+        <nav class="main-nav" aria-label="Основная навигация">
+            <a href="#catalog" data-nav-category="all" data-i18n="catalog">Каталог</a>
+            <a href="#catalog" data-nav-category="jackets" data-i18n="jackets">Куртки</a>
+            <a href="#catalog" data-nav-category="hoodies" data-i18n="hoodies">Худи</a>
+            <a href="#catalog" data-nav-category="sneakers" data-i18n="sneakers">Кроссовки</a>
+            <a href="#catalog" data-nav-category="pants" data-i18n="pants">Штаны</a>
+        </nav>
+        <div class="header-actions">
+            <button class="icon-button search-toggle" type="button" aria-label="Найти товары">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            </button>
+            <button class="cart-button" type="button" aria-label="Открыть корзину">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg>
+                <span data-i18n="cart">Корзина</span><b class="cart-count">0</b>
+            </button>
+            <label class="language-picker"><span class="sr-only" data-i18n="language">Язык</span><select id="language-select" aria-label="Язык" data-i18n-aria="language"><option value="ky">KY</option><option value="ru" selected>RU</option><option value="en">EN</option></select></label>
+            <button class="theme-toggle" type="button" aria-label="Включить тёмную тему" title="Включить тёмную тему"><span aria-hidden="true">☾</span></button>
+            <button class="menu-toggle icon-button" type="button" aria-label="Открыть меню" data-i18n-aria="openMenu" aria-expanded="false">
+                <span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <span class="eyebrow"><span class="eyebrow-dot"></span> <span data-i18n="heroEyebrow">Одежда для своего ритма</span></span>
+                <h1><span class="hero-line-one" data-i18n="heroTitleOne">Твой стиль.</span><br><span data-i18n="heroTitleTwo">Твои правила.</span></h1>
+                <p data-i18n="heroDescription">Вещи, в которых удобно быть собой. Собрали базу для города, выходных и всего, что между ними.</p>
+                <a class="primary-button" href="#catalog"><span data-i18n="heroButton">Смотреть коллекцию</span> <span aria-hidden="true">↘</span></a>
+                <div class="hero-note"><span class="note-avatars"><i>А</i><i>М</i><i>К</i></span><span data-i18n="heroNote">Уже выбрали свой стиль <strong>2 400+</strong> человек</span></div>
+            </div>
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=85" alt="Модель в стильной городской одежде" data-i18n-alt="heroImageAlt">
+                <div class="hero-sticker"><span>NEW<br>SEASON</span><b>26</b></div>
+                <div class="floating-label"><span class="floating-dot"></span> <span data-i18n="collection2026">Коллекция 2026</span> <span>→</span></div>
+            </div>
+            <div class="hero-index">01 <span>/</span> 04</div>
+        </section>
+
+        <section class="category-strip" aria-label="Категории товаров" data-i18n-aria="categoriesAria">
+            <button class="category-tile tile-jackets" data-category="jackets" type="button"><span data-i18n="tileJackets">01 / ВЕРХНЯЯ ОДЕЖДА</span><strong data-i18n="jackets">Куртки</strong><i>↗</i></button>
+            <button class="category-tile tile-hoodies" data-category="hoodies" type="button"><span data-i18n="tileHoodies">02 / НА КАЖДЫЙ ДЕНЬ</span><strong data-i18n="hoodies">Худи</strong><i>↗</i></button>
+            <button class="category-tile tile-sneakers" data-category="sneakers" type="button"><span data-i18n="tileSneakers">03 / ЛЕГКО НА НОГАХ</span><strong data-i18n="sneakers">Кроссовки</strong><i>↗</i></button>
+            <button class="category-tile tile-pants" data-category="pants" type="button"><span data-i18n="tilePants">04 / СВОБОДА ДВИЖЕНИЯ</span><strong data-i18n="pants">Штаны</strong><i>↗</i></button>
+        </section>
+
+        <section class="catalog-section" id="catalog">
+            <div class="section-heading">
+                <div><span class="eyebrow" data-i18n="catalogEyebrow">ВЫБИРАЙ СВОЁ</span><h2 data-i18n="catalogTitle">Каталог<span class="heading-period">.</span></h2></div>
+                <p data-i18n="catalogDescription">Продуманные детали. Комфортная посадка.<br>И никакого лишнего.</p>
+            </div>
+            <div class="catalog-toolbar">
+                <div class="filter-list" aria-label="Фильтр по категориям" data-i18n-aria="filtersAria">
+                    <button class="filter-chip active" type="button" data-filter="all"><span data-i18n="all">Всё</span> <span>40</span></button>
+                    <button class="filter-chip" type="button" data-filter="jackets"><span data-i18n="jackets">Куртки</span> <span>10</span></button>
+                    <button class="filter-chip" type="button" data-filter="hoodies"><span data-i18n="hoodies">Худи</span> <span>10</span></button>
+                    <button class="filter-chip" type="button" data-filter="sneakers"><span data-i18n="sneakers">Кроссовки</span> <span>10</span></button>
+                    <button class="filter-chip" type="button" data-filter="pants"><span data-i18n="pants">Штаны</span> <span>10</span></button>
+                </div>
+                <div class="catalog-controls">
+                    <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg><input type="search" id="search-input" placeholder="Найти вещь..." aria-label="Поиск товаров" data-i18n-placeholder="searchPlaceholder" data-i18n-aria="searchAria"><button class="clear-search" type="button" aria-label="Очистить поиск" data-i18n-aria="clearSearch">×</button></label>
+                    <label class="sort-select"><span data-i18n="sort">Сортировка:</span><select id="sort-select" aria-label="Сортировка товаров" data-i18n-aria="sortAria"><option value="popular" data-i18n="sortPopular">Популярное</option><option value="price-asc" data-i18n="sortCheaper">Сначала дешевле</option><option value="price-desc" data-i18n="sortCostlier">Сначала дороже</option><option value="name" data-i18n="sortName">По названию</option></select></label>
+                </div>
+            </div>
+            <div class="results-line"><span id="results-count">40 товаров</span><span class="results-decoration" data-i18n="resultsDecoration">НАЙДИ СВОЮ ФОРМУ&nbsp; — &nbsp;НАЙДИ СВОЮ ФОРМУ</span></div>
+            <div class="product-grid" id="product-grid" aria-live="polite"></div>
+            <div class="empty-state" id="empty-state" hidden><span>¯\_(ツ)_/¯</span><h3 data-i18n="emptyTitle">Ничего не нашли</h3><p data-i18n="emptyDescription">Попробуй изменить запрос или выбрать другую категорию.</p><button class="reset-button" type="button" data-i18n="resetFilters">Сбросить фильтры</button></div>
+        </section>
+        <section class="bottom-banner"><span class="eyebrow" data-i18n="bannerEyebrow">НЕ СТОЙ НА МЕСТЕ</span><h2><span data-i18n="bannerLineOne">Комфорт — это</span><br><span data-i18n="bannerLineTwo">тоже стиль.</span></h2><a href="#catalog"><span data-i18n="bannerButton">Выбрать свой образ</span> <span>↗</span></a><div class="banner-mark">s.</div></section>
+    </main>
+
+    <footer class="site-footer"><a class="brand" href="#">st<span>o</span>re<span class="brand-dot">.</span></a><p data-i18n="footerLine">Хорошие вещи. Твой собственный ритм.</p><span>© STORE 2026</span></footer>
+
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Корзина" aria-hidden="true" data-i18n-aria="cart">
+        <div class="drawer-header"><div><span class="eyebrow" data-i18n="drawerEyebrow">ТВОЙ ВЫБОР</span><h2><span data-i18n="cart">Корзина</span> <span class="drawer-count">(0)</span></h2></div><button class="close-drawer icon-button" type="button" aria-label="Закрыть корзину" data-i18n-aria="closeCart">×</button></div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-empty" id="cart-empty"><span>01</span><h3 data-i18n="cartEmpty">Пока здесь пусто</h3><p data-i18n="cartEmptyDescription">Самое время найти что-то своё.</p><button class="continue-shopping" type="button"><span data-i18n="continueShopping">Перейти к покупкам</span> <span>↗</span></button></div>
+        <div class="cart-footer" id="cart-footer"><div class="cart-total"><span data-i18n="total">Итого</span><strong id="cart-total">0 сом</strong></div><button class="checkout-button" type="button"><span data-i18n="checkout">Оформить заказ</span> <span>↗</span></button><p data-i18n="deliveryNote">Доставка рассчитывается при оформлении</p></div>
+    </aside>
+    <div class="toast" id="toast" role="status"></div>
+    <script src="app.js"></script>
+</body>
+</html>
